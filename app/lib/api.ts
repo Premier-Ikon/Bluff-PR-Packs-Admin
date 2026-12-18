@@ -24,6 +24,7 @@ export type PrRequest = {
   name: string;
   email: string;
   phone?: string;
+  requestedBy?: string;
   company: string;
   instagram: string;
   formattedAddress?: string;

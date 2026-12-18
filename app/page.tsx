@@ -126,6 +126,7 @@ export default function AdminPage() {
                     {request.trackingNumber ? <span className="pill is-ok">Tracked</span> : null}
                   </div>
                   <p className="request-meta">
+                    {request.requestedBy ? `Requested by ${request.requestedBy} · ` : ""}
                     {request.email}
                     {request.phone ? ` · ${request.phone}` : ""}
                     {request.createdAt ? ` · ${formatWhen(request.createdAt)}` : ""}

@@ -584,6 +584,12 @@ select:focus {
   color: var(--ink-soft);
 }
 
+.request-context {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
 .side-copy {
   font-size: 13px;
 }

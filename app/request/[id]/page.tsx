@@ -245,6 +245,23 @@ export default function RequestDetailPage() {
                   </div>
                 ) : null}
 
+                {request.requestedBy || request.notes ? (
+                  <div className="panel-grid request-context">
+                    {request.requestedBy ? (
+                      <div>
+                        <p className="section-label">Requested by</p>
+                        <p className="detail-copy">{request.requestedBy}</p>
+                      </div>
+                    ) : null}
+                    {request.notes ? (
+                      <div>
+                        <p className="section-label">Note</p>
+                        <p className="detail-copy">{request.notes}</p>
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
+
                 <div className="panel-grid">
                   <div>
                     <p className="section-label">Ship to</p>
@@ -297,12 +314,6 @@ export default function RequestDetailPage() {
                 </div>
               </section>
 
-              {request.notes ? (
-                <section className="panel">
-                  <p className="section-label">Notes</p>
-                  <p className="detail-copy">{request.notes}</p>
-                </section>
-              ) : null}
             </div>
 
             <aside className="detail-side">
@@ -368,7 +379,7 @@ export default function RequestDetailPage() {
                       {creating ? "Creating…" : "Create order & reserve"}
                     </button>
                     <p className="muted tiny">
-                      Requester details stay in the order note. Cancel the Shopify order if you will not ship.
+                      Requester details, requested by, and the note stay in the order note. Cancel the Shopify order if you will not ship.
                     </p>
                   </>
                 )}
